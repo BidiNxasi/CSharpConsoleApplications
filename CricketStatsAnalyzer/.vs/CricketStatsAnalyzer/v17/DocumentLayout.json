@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|c:\\users\\akinyeluaa\\documents\\visual studio 2022\\projects\\csiq2614 2025 projects\\cricketstatsanalyzer\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|solutionrelative:client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|c:\\users\\akinyeluaa\\documents\\visual studio 2022\\projects\\csiq2614 2025 projects\\cricketstatsanalyzer\\playermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|solutionrelative:playermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|c:\\users\\akinyeluaa\\documents\\visual studio 2022\\projects\\csiq2614 2025 projects\\cricketstatsanalyzer\\cricketplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|solutionrelative:cricketplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|c:\\users\\akinyeluaa\\documents\\visual studio 2022\\projects\\csiq2614 2025 projects\\cricketstatsanalyzer\\performancemetric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|solutionrelative:performancemetric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|c:\\users\\akinyeluaa\\documents\\visual studio 2022\\projects\\csiq2614 2025 projects\\cricketstatsanalyzer\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EFE0FC-6268-48DB-9642-7B8D57D34581}|CricketStatsAnalyzer.csproj|solutionrelative:performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerManagement.cs",
+              "DocumentMoniker": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\PlayerManagement.cs",
+              "RelativeDocumentMoniker": "PlayerManagement.cs",
+              "ToolTip": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\PlayerManagement.cs",
+              "RelativeToolTip": "PlayerManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T10:28:25.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CricketPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\CricketPlayer.cs",
+              "RelativeDocumentMoniker": "CricketPlayer.cs",
+              "ToolTip": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\CricketPlayer.cs",
+              "RelativeToolTip": "CricketPlayer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T10:25:53.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PerformanceMetric.cs",
+              "DocumentMoniker": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\PerformanceMetric.cs",
+              "RelativeDocumentMoniker": "PerformanceMetric.cs",
+              "ToolTip": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\PerformanceMetric.cs",
+              "RelativeToolTip": "PerformanceMetric.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T10:25:16.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Performance.cs",
+              "DocumentMoniker": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\Performance.cs",
+              "RelativeDocumentMoniker": "Performance.cs",
+              "ToolTip": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\Performance.cs",
+              "RelativeToolTip": "Performance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T10:24:31.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\Client.cs",
+              "RelativeDocumentMoniker": "Client.cs",
+              "ToolTip": "C:\\Users\\akinyeluaa\\Documents\\Visual Studio 2022\\Projects\\CSIQ2614 2025 Projects\\CricketStatsAnalyzer\\Client.cs",
+              "RelativeToolTip": "Client.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA1wA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T10:22:01.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

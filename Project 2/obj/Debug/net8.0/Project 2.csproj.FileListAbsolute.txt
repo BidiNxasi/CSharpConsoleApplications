@@ -1,0 +1,14 @@
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\bin\Debug\net8.0\Project 2.exe
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\bin\Debug\net8.0\Project 2.deps.json
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\bin\Debug\net8.0\Project 2.runtimeconfig.json
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\bin\Debug\net8.0\Project 2.dll
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\bin\Debug\net8.0\Project 2.pdb
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\Project 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\Project 2.AssemblyInfoInputs.cache
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\Project 2.AssemblyInfo.cs
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\Project 2.csproj.CoreCompileInputs.cache
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\Project 2.dll
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\refint\Project 2.dll
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\Project 2.pdb
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\Project 2.genruntimeconfig.cache
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\Project 2\obj\Debug\net8.0\ref\Project 2.dll

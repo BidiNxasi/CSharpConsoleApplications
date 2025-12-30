@@ -1,0 +1,14 @@
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\bin\Debug\net8.0\CricketStatsAnalyzer.exe
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\bin\Debug\net8.0\CricketStatsAnalyzer.deps.json
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\bin\Debug\net8.0\CricketStatsAnalyzer.runtimeconfig.json
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\bin\Debug\net8.0\CricketStatsAnalyzer.dll
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\bin\Debug\net8.0\CricketStatsAnalyzer.pdb
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\CricketStatsAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\CricketStatsAnalyzer.AssemblyInfoInputs.cache
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\CricketStatsAnalyzer.AssemblyInfo.cs
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\CricketStatsAnalyzer.csproj.CoreCompileInputs.cache
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\CricketStatsAnalyzer.dll
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\refint\CricketStatsAnalyzer.dll
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\CricketStatsAnalyzer.pdb
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\CricketStatsAnalyzer.genruntimeconfig.cache
+C:\Users\akinyeluaa\Documents\Visual Studio 2022\Projects\CSIQ2614 2025 Projects\CricketStatsAnalyzer\obj\Debug\net8.0\ref\CricketStatsAnalyzer.dll
